@@ -31,5 +31,4 @@ def test_LittleItems():
   #Act
   # TODO: Call the function that will be tested
   #Assert
-  # TODO: replace the pass with an assert to test the value returned.
-  pass
+    assert cost == 2.5
