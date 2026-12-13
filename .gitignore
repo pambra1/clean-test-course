@@ -23,3 +23,6 @@ env.bak/
 venv.bak/ 
 
 test*.sh
+git status# Cypress (repo root)
+/cypress/
+/cypress.config.js
